@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+google-genai
+playwright
+pyttsx3
+sounddevice
+SpeechRecognition
+numpy
+gTTS
+playsound3
+openpyxl
+opencv-python
